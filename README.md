@@ -29,6 +29,11 @@ A local decision-support prototype for handling room and equipment disruptions. 
 
 [View timetable capture](https://github.com/salma3dnan/campus-continuity-engine/blob/main/docs/screenshots/redesign-timetable.png) · [Engineering case study](https://github.com/salma3dnan/campus-continuity-engine/blob/main/docs/PORTFOLIO_CASE_STUDY.md)
 
+## Additional academic work
+
+- [Playfair Cipher — Python](https://github.com/salma3dnan/playfair-cipher-python): individual cryptography coursework, with seven round-trip checks and an independent known-ciphertext test.
+- [Academic Data Science & Applied AI Case Studies](https://github.com/salma3dnan/academic-data-science-case-studies): attributed collaborative studies of student outcome prediction, student spending and food-waste reduction. Includes the documented supervised-learning results and limitations.
+
 ## Technical learning and practice
 
 | Area | Tools and topics |
